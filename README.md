@@ -8,6 +8,7 @@
 [![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)](https://developer.mozilla.org/en-US/docs/Web/JavaScript)
 [![JsBarcode](https://img.shields.io/badge/JsBarcode-3.11-111111?style=for-the-badge)](https://github.com/lindell/JsBarcode)
 [![Printer](https://img.shields.io/badge/Printer-TSC%20TE244-2563EB?style=for-the-badge)](https://www.tscprinters.com/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green?style=for-the-badge)](LICENSE)
 
 **Barcode Printer: a one-page browser tool that prints retail price labels — store name, product, net weight, MRP and a CODE128 / EAN-13 barcode — two 38×38 mm stamps to a row on a TSC TE244 thermal printer**
 
@@ -341,6 +342,12 @@ Barcode_Printer_Website/
 [![Contributors](https://contrib.rocks/image?repo=atanucsejgec/Barcode_Printer_Website)](https://github.com/atanucsejgec/Barcode_Printer_Website/graphs/contributors)
 
 </div>
+
+---
+
+## 📄 License
+
+Released under the [MIT License](LICENSE).
 
 ---
 
